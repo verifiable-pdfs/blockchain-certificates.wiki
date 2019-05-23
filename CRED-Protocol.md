@@ -5,4 +5,4 @@ We currently implement the following operations (with hex code):
 * op_issue (0004)
 * op_issue_abs_expiry (0005)
 * op_revoke_batch (0008)
-* op_remoke_creds (000c)
+* op_revoke_creds (000c)
