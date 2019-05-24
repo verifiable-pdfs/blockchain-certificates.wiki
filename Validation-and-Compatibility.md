@@ -14,15 +14,43 @@ The validation functionality has been augmented with new versions:
   - new CRED operation supported: op_issue_abs_expiry
 * blockchain-certificates v1.3.0
   - expects pdf metadata with keys:
-    - version (pdf metadata version, currently 1)
-    - issuer (json object with name and identity)
+    - `version` (pdf metadata version, currently 1)
+    - `issuer` (json object with name and identity)
       - address (bitcoin address is effectively the identity)
       - verification (array with different types of verifications - TODO)
-    - metadata_object (json containing all custom client metadata)
+      - example:
+        ```json
+           {
+             "name": "University of Nicosia", 	
+             "identity": { 
+               "address": "1ffffaaaaa...", 
+               "verification": []  
+             }
+           }
+        ```
+    - `metadata` (json containing all custom client metadata)
       - for each metadata entry we have:  
         - label (what is displayed)
         - value (the value of the entry)
         - order (where it is displayed)
         - hide (whether to show in the validator)
-    - chainpoint_proof (json as per chainpoint.org v2)
+      - example:
+        ```json
+           {
+             "degree": {
+                         "label": "Degree",
+                         "order": 2,
+                         "value": "Computer Science",
+                         "hide": false
+                       },
+                       ...,
+             "graduation_date": {
+                                  "label": "Date of graduation",
+                                  "order": 7,
+                                  "value": "27/11/74",
+                                  "hide": false
+                                }
+           }
+        ```
+    - `chainpoint_proof` (json as per chainpoint.org v2)
         
