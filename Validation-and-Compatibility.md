@@ -12,5 +12,17 @@ The validation functionality has been augmented with new versions:
   - operations support (with hex code) are: op_issue, op_revoke_batch and op_revoke_creds
 * blockchain-certificates v1.2.0
   - new CRED operation supported: op_issue_abs_expiry
-
-
+* blockchain-certificates v1.3.0
+  - expects pdf metadata with keys:
+    - version (pdf metadata version, currently 1)
+    - issuer (json object with name and identity)
+      - address (bitcoin address is effectively the identity)
+      - verification (array with different types of verifications - TODO)
+    - metadata_object (json containing all custom client metadata)
+      - for each metadata entry we have:  
+        - label (what is displayed)
+        - value (the value of the entry)
+        - order (where it is displayed)
+        - hide (whether to show in the validator)
+    - chainpoint_proof (json as per chainpoint.org v2)
+        
