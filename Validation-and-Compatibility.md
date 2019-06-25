@@ -24,7 +24,7 @@ The validation functionality has been augmented with new versions:
              "name": "University of Nicosia", 	
              "identity": { 
                "address": "1ffffaaaaa...", 
-               "verification": []  
+               "verification": [ { "dns": { "url": "http://example.com" } } ]  
              }
            }
         ```
