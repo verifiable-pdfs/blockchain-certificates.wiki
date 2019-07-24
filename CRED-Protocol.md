@@ -11,4 +11,4 @@ We currently implement the following operations (with hex code):
 * op_revoke_creds (000c)
   - header (6B) + op (2B) + txid (32B) + cred_hash1 (20B) [+ cred_hash2 (20B)]
 * op_revoke_address (ff00)
-  - header (6B) + op (2B) + pkh1 (20B) + pkh2 (20B)
+  - header (6B) + op (2B) + pkh1 (20B)
